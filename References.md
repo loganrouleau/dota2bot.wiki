@@ -1,0 +1,1 @@
+http://blog.ycombinator.com/building-dota-bots-that-beat-pros-openais-greg-brockman-szymon-sidor-and-sam-altman/
