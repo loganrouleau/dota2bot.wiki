@@ -1,3 +1,5 @@
+KEY VALUE
+
 
 [VScript] mode_defend_ally_generic	table: 0x0022cf90
 
